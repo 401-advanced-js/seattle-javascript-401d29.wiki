@@ -1,0 +1,1 @@
+Linked lists are like a pipeline that is flexible towards start and endpoints having adjusting values. Every end of a pipe can be connected to the start of another pipe, and can be reconnected if there's a desire to disconnect. Each pipe would represent a node in a linked list, and the pointers would be to whatever next pipe in the list there is.
