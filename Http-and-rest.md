@@ -1,0 +1,3 @@
+#HTTP
+Stands for hypertext transfer protocol. This describes the communication from one server to another. HTTP processes like get, post, put and delete can transmit intent on data. There are also status codes sent with each process that specify the state of the response.
+With each request the client in need of information, the client put information relevant to making the request in a header, or the body of a request.
