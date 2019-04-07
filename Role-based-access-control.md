@@ -1,0 +1,3 @@
+# Role-based access control
+On a very high level, RBAC is the concept of restricting access to authorized people on a website. You don't want everybody to be able to change other user's passwords or change somebody else's work. There is a hierarchy of user roles that allow different permissions of what they can do on a website.
+![Roles](https://cybersecuritynews.co.uk/wp-content/uploads/2014/10/role-based-access-control.jpg)
