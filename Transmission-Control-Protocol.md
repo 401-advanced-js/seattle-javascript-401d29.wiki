@@ -1,1 +1,2 @@
 # TCP
+When a connection is setup between two devices, TCP is about breaking up information that is intended to be from device one and device two into packets, sending one packet at a time between the first and second device, and then terminating the connection when it's all done.
